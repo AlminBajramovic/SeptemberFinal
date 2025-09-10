@@ -1,0 +1,204 @@
+<div class="container mt-3">
+  <div>
+    <table class="table table-striped" id="film-performance">
+      <thead>
+        <tr>
+          <th>Action</th>
+          <th>Category ID</th>
+          <th>Category name</th>
+          <th>Total number of moview</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="text-center">
+            <div class="btn-group" role="group">
+              <button
+                type="button"
+                class="btn btn-warning"
+                onclick="FilmService.edit_film(1)"
+              >
+                Edit
+              </button>
+              <button
+                type="button"
+                class="btn btn-danger"
+                onclick="FilmService.delete_film(1)"
+              >
+                Delete
+              </button>
+            </div>
+          </td>
+          <td>1</td>
+          <td>Action</td>
+          <td>64</td>
+        </tr>
+        <tr>
+          <td class="text-center">
+            <div class="btn-group" role="group">
+              <button
+                type="button"
+                class="btn btn-warning"
+                onclick="FilmService.edit_film(2)"
+              >
+                Edit
+              </button>
+              <button
+                type="button"
+                class="btn btn-danger"
+                onclick="FilmService.delete_film(2)"
+              >
+                Delete
+              </button>
+            </div>
+          </td>
+          <td>2</td>
+          <td>Animation</td>
+          <td>66</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- Modal -->
+<div
+  class="modal fade"
+  id="customer-details-modal"
+  tabindex="-1"
+  aria-labelledby="customer-details-label"
+  aria-hidden="true"
+>
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="customer-details-label">Modal title</h1>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="modal"
+          aria-label="Close"
+        ></button>
+      </div>
+      <div class="modal-body">
+        <table class="table">
+          <thead>
+            <tr>
+              <th scope="col">#</th>
+              <th scope="col">Rental date</th>
+              <th scope="col">Film title</th>
+              <th scope="col">Payment amount</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">1</th>
+              <td>2024-02-03</td>
+              <td>Flowers</td>
+              <td>3.20</td>
+            </tr>
+            <tr>
+              <th scope="row">2</th>
+              <td>2024-02-06</td>
+              <td>Good morning</td>
+              <td>2.45</td>
+            </tr>
+            <tr>
+              <td colspan="3"><strong>Total bill</strong></td>
+              <td>5.65</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!--TODO add modal with edit film form properties -->
+
+<!-- Modal -->
+<div
+  class="modal fade"
+  id="edit-film-modal"
+  tabindex="-1"
+  aria-labelledby="edit-film-modal-label"
+  aria-hidden="true"
+>
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <form action="#">
+        <div class="modal-header">
+          <h5 class="modal-title" id="film-edit-title">Edit film</h5>
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Close"
+          ></button>
+        </div>
+        <div class="modal-body">
+          <input type="hidden" id="film_id" name="film_id" />
+          <div class="mb-3 mt-3">
+            <label for="firstName">Title</label>
+            <input
+              type="text"
+              class="form-control"
+              id="title"
+              placeholder="Enter Title"
+              name="firstName"
+            />
+          </div>
+          <div class="mb-3">
+            <label for="lastName">Description</label>
+            <input
+              type="text"
+              class="form-control"
+              id="description"
+              placeholder="Enter Description"
+              name="lastName"
+            />
+          </div>
+          <div class="mb-3">
+            <label for="email">Release Year</label>
+            <input
+              type="text"
+              class="form-control"
+              id="release_year"
+              placeholder="Enter Release Year"
+              name="email"
+            />
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-dismiss="modal"
+          >
+            Close
+          </button>
+          <button type="submit" class="btn btn-primary">Save changes</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<script>
+  /* 
+    1. Populate the table with id `film-performance` with the data returned
+       from the database. It does not have to be paginated. (5 points)
+    2. Implement the delete logic in the predefined function. (5 points)
+    3. When Edit button is clicked
+      a. fetch the film with clicked id (5 points)
+      b. populate the modal (id `edit-film-modal`) form with data about given film (5 points)
+      d. when user clicks "Save changes" button in the modal persist changes
+         for that film in the database (10 points)
+   */
+</script>
